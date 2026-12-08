@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|c:\\users\\signo\\desktop\\scuola\\classequarta\\informatica\\c#\\eseavalonia8_091226\\esegiocooca\\casella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|solutionrelative:esegiocooca\\casella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|c:\\users\\signo\\desktop\\scuola\\classequarta\\informatica\\c#\\eseavalonia8_091226\\esegiocooca\\tabellone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|solutionrelative:esegiocooca\\tabellone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|c:\\users\\signo\\desktop\\scuola\\classequarta\\informatica\\c#\\eseavalonia8_091226\\esegiocooca\\giocatore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|solutionrelative:esegiocooca\\giocatore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|c:\\users\\signo\\desktop\\scuola\\classequarta\\informatica\\c#\\eseavalonia8_091226\\esegiocooca\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|solutionrelative:esegiocooca\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|c:\\users\\signo\\desktop\\scuola\\classequarta\\informatica\\c#\\eseavalonia8_091226\\esegiocooca\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6AB277-D45D-A5E9-C7F4-07FB093EBC1D}|eseGiocoOca\\eseGiocoOca.csproj|solutionrelative:esegiocooca\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Casella.cs",
+              "DocumentMoniker": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Casella.cs",
+              "RelativeDocumentMoniker": "eseGiocoOca\\Casella.cs",
+              "ToolTip": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Casella.cs",
+              "RelativeToolTip": "eseGiocoOca\\Casella.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:45:57.989Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Giocatore.cs",
+              "DocumentMoniker": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Giocatore.cs",
+              "RelativeDocumentMoniker": "eseGiocoOca\\Giocatore.cs",
+              "ToolTip": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Giocatore.cs",
+              "RelativeToolTip": "eseGiocoOca\\Giocatore.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:46:03.337Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tabellone.cs",
+              "DocumentMoniker": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Tabellone.cs",
+              "RelativeDocumentMoniker": "eseGiocoOca\\Tabellone.cs",
+              "ToolTip": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\Tabellone.cs",
+              "RelativeToolTip": "eseGiocoOca\\Tabellone.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwGAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:46:09.173Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "eseGiocoOca\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\MainWindow.axaml",
+              "RelativeToolTip": "eseGiocoOca\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T16:03:17.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "eseGiocoOca\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\MainWindow.axaml.cs",
+              "RelativeToolTip": "eseGiocoOca\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAcwOIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:03:15.963Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

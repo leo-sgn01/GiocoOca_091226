@@ -1,0 +1,51 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="eseGiocoOca.MainWindow"
+        Title="Gioco dell'Oca" Width="850" Height="700"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid RowDefinitions="Auto,*,Auto" Margin="10">
+
+        <TextBlock Grid.Row="0" Text="GIOCO DELL'OCA"
+                   FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,8"/>
+
+        <Border Grid.Row="1" BorderBrush="Gray" BorderThickness="1"
+                CornerRadius="6" Padding="6">
+            <ScrollViewer HorizontalScrollBarVisibility="Auto"
+                          VerticalScrollBarVisibility="Auto">
+                <Grid Name="grdTabellone"
+                      HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </ScrollViewer>
+        </Border>
+
+        <Grid Grid.Row="2" ColumnDefinitions="250,*" Margin="0,10,0,0">
+            <StackPanel Grid.Column="0" Spacing="6" Margin="0,0,10,0">
+                <TextBlock Name="txtTurno" Text="Tocca al giocatore 1"
+                           FontSize="15" FontWeight="Bold"/>
+                <TextBlock Name="txtInfoG1" Text="G1: casella 0" FontSize="14"/>
+                <TextBlock Name="txtInfoG2" Text="G2: casella 0" FontSize="14"/>
+                <TextBlock Name="txtDadi" Text="Dadi: -" FontSize="15" FontWeight="Bold"/>
+
+                <Button Name="btnTira" Content="Tira i dadi" FontSize="15"
+                        Padding="10,6" HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center"
+                        Click="BtnTira_Click"/>
+                <Button Name="btnReset" Content="Nuova partita" FontSize="13"
+                        Padding="8,5" HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center"
+                        Click="BtnReset_Click"/>
+            </StackPanel>
+
+            <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1"
+                    CornerRadius="6" Padding="6">
+                <ScrollViewer Name="scrlLog" VerticalScrollBarVisibility="Auto">
+                    <TextBlock Name="txtLog" TextWrapping="Wrap" FontSize="12"/>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

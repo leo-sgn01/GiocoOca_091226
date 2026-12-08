@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\eseGiocoOca.csproj": {}
+    "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\eseGiocoOca.csproj": {}
   },
   "projects": {
-    "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\eseGiocoOca.csproj": {
+    "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\eseGiocoOca.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\eseGiocoOca.csproj",
+        "projectUniqueName": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\eseGiocoOca.csproj",
         "projectName": "eseGiocoOca",
-        "projectPath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\eseGiocoOca.csproj",
+        "projectPath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\eseGiocoOca.csproj",
         "packagesPath": "C:\\Users\\signo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\obj\\",
+        "outputPath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

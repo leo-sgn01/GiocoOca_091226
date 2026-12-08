@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("eseGiocoOca")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f98f10b48a1f18a9f79bb24ddae885721fab9211")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39675beeedc5f5bfacd42548635faa37b673158c")]
 [assembly: System.Reflection.AssemblyProductAttribute("eseGiocoOca")]
 [assembly: System.Reflection.AssemblyTitleAttribute("eseGiocoOca")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

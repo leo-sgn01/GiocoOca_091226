@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "16cKzNdrD3s=",
+  "dgSpecHash": "phl0Eu00g/I=",
   "success": true,
-  "projectFilePath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\C#\\eseAvalonia8_091226\\eseGiocoOca\\eseGiocoOca.csproj",
+  "projectFilePath": "C:\\Users\\signo\\Desktop\\Scuola\\ClasseQuarta\\Informatica\\cartellaGithub\\EsercizioGiocoOca_v3_Avalonia\\eseGiocoOca\\eseGiocoOca.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\signo\\.nuget\\packages\\avalonia\\12.1.6\\avalonia.12.1.6.nupkg.sha512",
     "C:\\Users\\signo\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.27548.20260419\\avalonia.angle.windows.natives.2.1.27548.20260419.nupkg.sha512",

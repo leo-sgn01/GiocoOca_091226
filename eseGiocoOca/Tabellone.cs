@@ -22,7 +22,7 @@ namespace eseGiocoOca
         public Tabellone()
         {
             this.tabellone = new Casella[CasellaFine + 1];
-            for(int i = 0; i < CasellaFine; i++)
+            for(int i = 0; i <= CasellaFine; i++)
             {
                 this.tabellone[i] = new Casella(i);
             }
